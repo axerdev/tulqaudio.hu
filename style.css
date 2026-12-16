@@ -46,8 +46,8 @@ p{font-size:clamp(1.05rem,1.52vw,1.4rem);line-height:1.48;text-wrap:pretty}
 h2{font-size:clamp(4rem,8vw,8rem)}
 .crew h2{margin-bottom:.55em}
 article{grid-template-columns:30% 1fr;gap:8%;padding:50px 0;border-top:1px solid #ffecd14a}
-.crew article img{border:8px solid var(--cream);transform:rotate(-3deg);box-shadow:7px 7px var(--rust)}
-.crew article+article img{transform:rotate(3deg)}
+.crew article img{border:8px solid var(--cream);transform:rotate(0deg);box-shadow:7px 7px var(--rust)}
+.crew article+article img{transform:rotate(0deg)}
 h3{font-size:clamp(2rem,4vw,4rem);line-height:1.16;margin-bottom:.42em}
 h3 em{margin-left:.15em}
 article p,.story p{max-width:38em;margin-top:.85em}
@@ -56,7 +56,7 @@ footer{border-top:1px solid #ffecd143;padding:36px 0}
 .organ,#download,.rig{text-align:center}
 .organ{padding:4vw 0 6vw;background:radial-gradient(ellipse at 50% 62%,var(--blue),transparent 68%)}
 .organ h1 img{width:min(44vw,610px);margin:auto;position:relative}
-.front{width:min(91%,1340px);margin:max(-12vw,-177px) auto max(-9vw,-133px);filter:drop-shadow(0 22px 18px #0007)}
+.front{width:min(91%,1340px);margin:max(-12vw,-500px) auto max(-6vw,-133px);filter:drop-shadow(0 22px 18px #0007)}
 .actions{justify-content:center;gap:2rem;flex-wrap:wrap;position:relative}
 .guide{text-decoration:underline;text-underline-offset:5px;font-weight:bold}
 .story{grid-template-columns:46% 54%;border-top:1px solid #ffecd143}
@@ -68,6 +68,7 @@ footer{border-top:1px solid #ffecd143;padding:36px 0}
 .effects article+article{grid-template-columns:1fr 40%}
 .effects article+article img{order:2}
 .effects h3{color:var(--pop)}
+.inspired p {margin-bottom: 22px; font-size: 12px;}
 #download{background:var(--rust)}
 #download em{color:inherit}
 #download p{margin:2em auto}
