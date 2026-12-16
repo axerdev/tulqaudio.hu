@@ -34,7 +34,7 @@ p{font-size:clamp(1.05rem,1.52vw,1.4rem);line-height:1.48;text-wrap:pretty}
 .hero p{max-width:20em;margin:0 0 1.45em}
 .button{display:inline-flex;justify-content:center;align-items:center;padding:16px 31px;background:var(--pop);border-radius:50px;color:var(--ink);font-size:1.08rem;font-weight:700;transition:transform .2s,background .2s}
 .button:hover,.feature:hover .button{transform:translateY(-3px);background:var(--cream)}
-.vinyl{width:107%;margin-left:-2%;transition:transform .5s}
+.vinyl{width:80%;margin-left:20%;transition:transform .5s}
 .vinyl:hover{transform:rotate(5deg)}
 #plugins,.rig{background:var(--blue)}
 .feature{grid-template-columns:38% 62%;padding:6vw 0;overflow:hidden}
