@@ -382,7 +382,7 @@ footer {
 }
 
 .organ {
-  padding: 4vw 0 6vw;
+  padding: 4vw 0 2vw;
   background: radial-gradient(ellipse at 50% 62%, var(--blue), transparent 68%);
 }
 
@@ -399,7 +399,7 @@ footer {
 }
 
 .inspired p {
-  margin-bottom: 22px;
+  margin-bottom: 10px;
   font-size: 12px;
 }
 
@@ -668,4 +668,10 @@ footer {
   * {
     transition: none !important;
   }
+}
+
+
+.pndl {
+    margin-top: 24px;
+    font-size: 25px;
 }

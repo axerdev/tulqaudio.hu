@@ -47,7 +47,7 @@
         <p>Inspired by the legendary <i>Philips Phillicorda</i></p>
       </div>
       <div class="actions">
-        <a class="button feature-cta" style="size: 500px;" href="#download">Download</a>
+        <a class="button feature-cta pndl" href="#download">Download</a>
       </div>
     </section>
 
@@ -93,11 +93,26 @@
         <h2>GET <em>Panaphill</em></h2>
         <p>VST3 and standalone on Windows and macOS. Audio Units included on Mac.</p>
         <div class="actions">
-          <a class="button" href="https://github.com/axerdev/Panaphill/releases/download/v1.0.0/Panaphill-1.0.0-macOS-Universal.pkg">macOS Universal</a>
-          <a class="button" href="https://github.com/axerdev/Panaphill/releases/download/v1.0.0/Panaphill-1.0.0-Windows-x64-Setup.exe">Windows x64</a>
+          <a class="button" data-platform="macos-universal" href="https://github.com/axerdev/Panaphill/releases/download/v1.0.0/Panaphill-1.0.0-macOS-Universal.pkg">macOS Universal</a>
+          <a class="button" data-platform="windows-x64" href="https://github.com/axerdev/Panaphill/releases/download/v1.0.0/Panaphill-1.0.0-Windows-x64-Setup.exe">Windows x64</a>
         </div>
         <a class="guide" href="https://github.com/axerdev/Panaphill#choose-your-download">System requirements and installation</a>
       </div>
+      <script>
+  document.querySelectorAll('.actions a.button[data-platform]').forEach((link) => {
+    link.addEventListener('click', () => {
+      if (typeof gtag !== 'function') return;
+
+      gtag('event', 'panaphill_download', {
+        platform: link.dataset.platform,
+        version: '1.0.0',
+        link_url: link.href,
+        transport_type: 'beacon'
+      });
+    });
+  });
+</script>
+
     </section>
   </main>
 
